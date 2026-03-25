@@ -8,6 +8,48 @@
     },
     {
       "path": "./apps/gateway"
+    },
+    {
+      "path": "./apps/auth-service-e2e"
+    },
+    {
+      "path": "./apps/auth-service"
+    },
+    {
+      "path": "./apps/user-service-e2e"
+    },
+    {
+      "path": "./apps/user-service"
+    },
+    {
+      "path": "./apps/wallet-service-e2e"
+    },
+    {
+      "path": "./apps/wallet-service"
+    },
+    {
+      "path": "./apps/session-service-e2e"
+    },
+    {
+      "path": "./apps/session-service"
+    },
+    {
+      "path": "./apps/chat-service-e2e"
+    },
+    {
+      "path": "./apps/chat-service"
+    },
+    {
+      "path": "./libs/shared-dto"
+    },
+    {
+      "path": "./libs/shared-ultils"
+    },
+    {
+      "path": "./libs/shared-config"
+    },
+    {
+      "path": "./libs/shared-logger"
     }
   ]
 }

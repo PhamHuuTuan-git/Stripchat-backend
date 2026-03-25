@@ -1,0 +1,26 @@
+{
+  "name": "@stripchat-backend/chat-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@stripchat-backend/chat-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/chat-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@stripchat-backend/chat-service:build",
+          "@stripchat-backend/chat-service:serve"
+        ]
+      }
+    }
+  }
+}

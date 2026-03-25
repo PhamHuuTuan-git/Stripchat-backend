@@ -1,0 +1,26 @@
+{
+  "name": "@stripchat-backend/auth-service-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@stripchat-backend/auth-service"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/auth-service-e2e/jest.config.cts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@stripchat-backend/auth-service:build",
+          "@stripchat-backend/auth-service:serve"
+        ]
+      }
+    }
+  }
+}
